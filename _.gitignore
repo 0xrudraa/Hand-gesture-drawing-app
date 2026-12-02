@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated exports
+air_cad_*.pdf
+
+# MediaPipe model (download separately, see README)
+hand_landmarker.task
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
